@@ -1,0 +1,7 @@
+included-dirs:
+  - src
+  - README
+
+included-files:
+  - "*.agda"
+  - "*.md"

@@ -45,3 +45,6 @@ Thumbs.db
 
 # Ignore Everything.agda
 Everything.agda
+
+# direnv
+.direnv/
